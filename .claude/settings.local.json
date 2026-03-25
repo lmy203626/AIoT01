@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(wc -l web/*.py)",
+      "Bash(wc -l edge_sim/*.py)"
+    ]
+  }
+}
