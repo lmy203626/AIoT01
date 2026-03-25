@@ -5,16 +5,8 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="5c58949d-99e8-4c54-8eb8-96f7e23ea444" name="更改" comment="">
-      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/agent/agent_core.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/edge_sim/device_sim.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/knowledge/docs/数据中心基础设施运行维护标准.pdf" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/knowledge/docs/浪潮英信服务器 NF5466M6 用户手册 V1.8.pdf" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/knowledge/rag_core.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/web/control_exec.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/web/web_app.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
